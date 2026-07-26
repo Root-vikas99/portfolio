@@ -330,12 +330,6 @@ h1 .reveal-up, h1.reveal-up{ animation-delay: 0.25s; }
 }
 .project-card:hover::before{ opacity: 1; }
 
-.project-number{
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  color: var(--accent);
-}
-
 .project-card h3{
   font-family: var(--font-display);
   font-size: 1.3rem;
