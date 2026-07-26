@@ -3,9 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vikas Chauhan| Portfolio</title>
-<meta name="description" content="Your one-line description goes here.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<title>Vikas Chauhan | Portfolio</title>
+<meta name="description" content="Vikas Chauhan — Computer Science student learning by building. Exploring programming, web, and how systems work.">
+<meta name="author" content="Vikas Chauhan">
+<meta property="og:title" content="Vikas Chauhan | Portfolio">
+<meta property="og:description" content="Computer Science student · Learning by building · Exploring web, systems, and problem-solving.">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&display=swap" rel="stylesheet">
@@ -27,7 +30,8 @@
       <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
+        <li><a href="#learning">Learning</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -38,88 +42,146 @@
 
   <!-- HERO -->
   <section id="hero">
+    <p class="eyebrow reveal-up">Computer Science Student</p>
     <h1 class="reveal-up">
       <span class="glitch" data-text="Vikas Chauhan">Vikas Chauhan</span>
     </h1>
     <p class="hero-sub reveal-up">
-       I am a Computer Science student who enjoys exploring new technologies
-        and understanding how systems work.
-       
+      Learning by building. Exploring programming, web development, and how systems work —
+      one concept and one project at a time.
     </p>
     <div class="hero-actions reveal-up">
-      <a class="btn btn-primary" href="RESUME.JPG" alt="Not Available"><i class="fas fa-download" aria-hidden="true"></i> Resume</a>
-      <a class="btn btn-ghost" href="#projects">View Projects</a>
+      <a class="btn btn-primary" href="resume.pdf" download>
+        <i class="fas fa-download" aria-hidden="true"></i> Resume
+      </a>
+      <a class="btn btn-ghost" href="#contact">Get in touch</a>
     </div>
   </section>
 
   <!-- ABOUT -->
   <section id="about" class="block">
     <h2>About Me</h2>
-    <p class="lead">
-    
-I enjoy learning by building things, testing ideas, and improving my skills along the way. Right now I’m exploring different areas of computer science to find the places where I can make a real difference. I like to understand how things work instead of just accepting them, and when something sparks my curiosity I usually follow it all the way.
-
-I prefer practical thinking and honest conversations over unnecessary complexity. I’m open to different viewpoints, but I judge ideas by how well they work and how useful they are. As a developer, I care more about solving real problems than making a portfolio. If someone uses what I build and walks away feeling satisfied, that’s the kind of impact I want to make.
-    
-   
-    </p>
+    <div class="about-content">
+      <p class="lead">
+        I’m a Computer Science student who enjoys understanding how things work instead of just using them.
+        I learn best by building small things, testing ideas, and improving step by step.
+      </p>
+      <p class="lead">
+        Right now I’m focused on strengthening my fundamentals — programming, problem-solving, and web basics —
+        while staying curious about systems and new tools. I prefer practical thinking and clear communication
+        over unnecessary complexity. If something I build helps someone or teaches me something real, that’s a win.
+      </p>
+    </div>
   </section>
 
   <!-- SKILLS -->
   <section id="skills" class="block">
     <h2>Skills</h2>
+    <p class="lead section-intro">What I use while learning and practicing.</p>
     <div class="skills-grid">
       <div class="skill-card">
         <i class="fas fa-code" aria-hidden="true"></i>
         <h3>Languages</h3>
-        <p> C C++ Python </p>
+        <ul class="chip-list" aria-label="Programming languages">
+          <li>C</li>
+          <li>C++</li>
+          <li>Python</li>
+        </ul>
       </div>
       <div class="skill-card">
         <i class="fas fa-layer-group" aria-hidden="true"></i>
         <h3>Web</h3>
-        <p> HTML CSS JavaScript</p>
+        <ul class="chip-list" aria-label="Web technologies">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
       </div>
       <div class="skill-card">
         <i class="fas fa-toolbox" aria-hidden="true"></i>
         <h3>Tools</h3>
-        <p> Git Github VSCode AI Tools </p>
+        <ul class="chip-list" aria-label="Development tools">
+          <li>Git</li>
+          <li>GitHub</li>
+          <li>VS Code</li>
+          <li>AI Tools</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- PROJECTS -->
-  <section id="projects" class="block">
-    <h2>Projects</h2>
+  <!-- LEARNING -->
+  <section id="learning" class="block">
+    <h2>Learning &amp; Practice</h2>
+    <p class="lead section-intro">
+      I’m still early in my journey, so this section tracks what I’m practicing — not a long project list yet.
+    </p>
     <div class="project-grid">
       <article class="project-card">
-        <h3> AI Portfolio </h3>
-        <p>A portfolio site made using ai tools for understanding how they works</p>
-        <span class="tech">[  HTML · CSS · JavaScript ]</span>
+        <span class="badge">Live</span>
+        <h3>Personal Portfolio</h3>
+        <p>
+          This site — a dark, responsive portfolio built to practice layout, accessibility basics,
+          and clean frontend structure while I learn.
+        </p>
+        <span class="tech">HTML · CSS · JavaScript</span>
       </article>
       <article class="project-card">
-        <h3> Comming Soon</h3>
-        <p> Working..</p>
-        <span class="tech">[  Tech Used  ]</span>
+        <span class="badge badge-soft">In progress</span>
+        <h3>Core CS fundamentals</h3>
+        <p>
+          Strengthening programming with C/C++ and Python, plus problem-solving practice.
+          Building confidence before bigger project work.
+        </p>
+        <span class="tech">C · C++ · Python · DSA basics</span>
       </article>
+      <article class="project-card">
+        <span class="badge badge-soft">Next up</span>
+        <h3>Small web builds</h3>
+        <p>
+          Planning a few focused practice apps to apply HTML, CSS, and JavaScript more deeply —
+          simple, useful, and well-structured.
+        </p>
+        <span class="tech">HTML · CSS · JavaScript</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="block">
+    <h2>Education</h2>
+    <div class="info-card">
+      <div class="info-card-top">
+        <h3>B.Tech · Computer Science &amp; Engineering</h3>
+        <span class="status-pill">Student</span>
+      </div>
+      <p class="info-meta">Currently pursuing undergraduate studies in Computer Science.</p>
+      <p class="lead">
+        Focus areas while studying: programming fundamentals, web development basics,
+        and understanding how software systems fit together.
+      </p>
     </div>
   </section>
 
   <!-- CONTACT -->
   <section id="contact" class="block">
     <h2>Contact</h2>
-    <p class="lead">Let's build something cool.</p>
+    <p class="lead">
+      Open to conversations about learning, tech, and future opportunities.
+      Feel free to reach out.
+    </p>
     <div class="social-links">
       <a href="mailto:workplace.vikas@outlook.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-      <a href="https://linkedin.com/in/vikas-chauhan-291435318" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-      <a href="https://github.com/Root-vikas99" aria-label="GitHub"><i class="fab fa-github"></i></a>
-      <a href="https://twitter.com/Vikas_Chauh" aria-label="Twitter / X"><i class="fab fa-twitter"></i></a>
+      <a href="https://linkedin.com/in/vikas-chauhan-291435318" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/Root-vikas99" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://twitter.com/Vikas_Chauh" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X"><i class="fab fa-twitter"></i></a>
     </div>
   </section>
 
 </main>
 
 <footer>
-  <p>© 2026 Vikas Chauhan | All rights reserved </p>
+  <p>© 2026 Vikas Chauhan · Built while learning</p>
 </footer>
 
 <script src="script.js"></script>

@@ -72,7 +72,7 @@ if (navToggle && mainNav) {
 }
 
 // ---------- Scroll reveal for sections ----------
-const revealTargets = document.querySelectorAll(".block, .skill-card, .project-card");
+const revealTargets = document.querySelectorAll(".block, .skill-card, .project-card, .info-card");
 revealTargets.forEach(el => el.classList.add("reveal"));
 
 if (!prefersReducedMotion && "IntersectionObserver" in window) {

@@ -1,18 +1,26 @@
-# Portfolio — Dark Animated Theme
+# Portfolio — Vikas Chauhan
 
-## What's inside
-- `index.html` — page content (placeholder text in brackets, e.g. `[ Replace: ... ]`)
-- `styles.css` — dark theme, gradient/glitch effects, animations (all CSS variables at top)
-- `script.js` — particle background canvas, mobile nav, scroll-reveal
-- `resume.pdf` — swap this out with your own résumé file (keep the filename or update the link in index.html)
+Student portfolio (dark animated theme). Built while learning web fundamentals.
 
-## Before you publish
-Search the project for `[ Replace` and `YOUR NAME` / `you@example.com` / `#` (in social links) —
-these are all placeholders meant to be swapped with your real content.
+## Files
+- `index.html` — page content
+- `styles.css` — dark theme, gradients, animations (CSS variables at top)
+- `script.js` — particle background, mobile nav, scroll-reveal
+- `resume.pdf` — résumé download (replace anytime; keep the filename or update the link)
 
-## Colors
-Edit the `:root` block at the top of styles.css:
-- `--accent` (pink), `--accent-2` (purple), `--accent-3` (teal) control the gradient/glow colors used everywhere.
+## Preview
+Open `index.html` in a browser, or from this folder:
 
-## Motion
-Respects `prefers-reduced-motion` automatically — animations are disabled for users who have that OS setting on.
+```bash
+python3 -m http.server 8080
+```
+
+Then visit `http://localhost:8080`.
+
+## Customize
+- **Colors:** edit the `:root` block in `styles.css` (`--accent`, `--accent-2`, `--accent-3`)
+- **Content:** education details, skills chips, and learning cards in `index.html`
+- **Motion:** respects `prefers-reduced-motion` automatically
+
+## Sections
+About · Skills · Learning & Practice · Education · Contact
